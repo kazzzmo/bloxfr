@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/redzx999/redzhub/refs/heads/main/mainvn.luau"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=chiyo"))()
