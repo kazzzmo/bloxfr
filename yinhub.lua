@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://flowauth.net/v1/loaders/yinhubbf.lua"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=chullu_hub"))()
