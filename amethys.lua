@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/kazzzmo/bloxfr/refs/heads/main/Amethyst_V5_VietHoa_Dynamic.lua"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=ymathis"))()
