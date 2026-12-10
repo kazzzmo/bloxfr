@@ -1,2 +1,1 @@
-getgenv().Language="English"
-loadstring(game:HttpGet("https://raw.githubusercontent.com/realkismile/RJRHub/refs/heads/main/AutoBounty"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=rububasic"))()
