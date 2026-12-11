@@ -51,5 +51,5 @@ local function switch(v) vietnamese=v; vi.BackgroundColor3=v and Color3.fromRGB(
 connect(vi.Activated,function() switch(true) end); connect(en.Activated,function() switch(false) end); switch(true)
 for _,root in ipairs(roots) do pcall(function() connect(root.DescendantAdded,function(o) if isText(o) then task.defer(function() if active and o.Parent then identify(o) end end) end end); for _,o in ipairs(root:GetDescendants()) do identify(o) end end) end
 env.RedzTranslationCleanup=function() active=false; for _,c in ipairs(connections) do c:Disconnect() end; for o,r in pairs(tracked) do pcall(function() o.Text=r.original end) end; gui:Destroy() end
-local success,err=pcall(function() loadstring(game:HttpGet('https://raw.githubusercontent.com/bloxfruitsnokey/Redz/refs/heads/main/Amethyst/v6.1.luau'))() end)
+local success,err=pcall(function() loadstring(game:HttpGet('https://raw.githubusercontent.com/bloxfruitsnokey/Redz/refs/heads/main/Amethyst/v7.luau'))() end)
 if not success then warn('Amethyst - Blox Fruit: '..tostring(err)) end
