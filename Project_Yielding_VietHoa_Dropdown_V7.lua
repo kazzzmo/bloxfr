@@ -304,6 +304,6 @@ end
 
 -- Exact original link supplied by the user; executed only on the user's client.
 local success,err=pcall(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/bloxfruitsnokey/Redz/refs/heads/main/Aquamarine/v7.luau"))()
+    loadstring(game:HttpGet("https://flowauth.net/v1/loaders/7127262d4b6b41eb2262d06ab94b3432.lua"))()
 end)
 if not success then warn("Project Yielding loader: "..tostring(err)) end
