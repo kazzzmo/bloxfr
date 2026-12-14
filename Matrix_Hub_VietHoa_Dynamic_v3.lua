@@ -32,7 +32,7 @@ local Config = {
     BarHeight         = 40,
     PillSize          = 42,
     SaveFile          = 'MatrixVietHoa_v3.txt',
-    LoaderURL         = 'https://flowauth.net/v1/loaders/matrixnewui.lua',
+    LoaderURL         = 'https://flowauth.net/v1/loaders/5815ee25fa80e922d7522d9274243234.lua',
 }
 --====================================================--
 
