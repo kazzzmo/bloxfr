@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=dynamic"))()
+loadstring(game:HttpGet("https://flowauth.net/v1/loaders/4f341326e4d0e82e56b5bfcb374c5531.lua"))()
